@@ -1,6 +1,6 @@
 # PLANO — Local Kit em Português ("O Laboratório Local")
 
-> Plano para recriar, em PT-BR, o site **https://hermes-masterclass.vercel.app/local-kit/**
+> Plano para recriar, em PT-BR, o site **https://hermes-masterclass.vercel.app/arckhe-local-kit/**
 > ("The Local Lab · Bonus Kit — Hermes Masterclass").
 > Captura completa do original em `referencia/original.html` + `referencia/raw-images/` (baixados em 2026-07-16).
 
@@ -205,7 +205,7 @@ comparativos) trocando as metáforas para o vocabulário sci-fi correspondente.
 10. `git init` + repo `linnoff88-dev/local-kit` (autor `linnoff88-dev <linnoff88-dev@gmail.com>`),
     commit + push; ativar GitHub Pages (main, `/`).
 11. Concluído = push no origin + página respondendo em
-    `https://linnoff88-dev.github.io/arckhe-/`.
+    `https://linnoff88-dev.github.io/arckhe-local-kit/arckhe-/`.
 12. (Se desejado) card no portal via skill `atualiza-portal`.
 
 ---
@@ -213,7 +213,7 @@ comparativos) trocando as metáforas para o vocabulário sci-fi correspondente.
 ## 4. Estrutura final do repo
 
 ```
-local-kit/
+arckhe-local-kit/
 ├── PLANO.md              ← este plano
 ├── conteudo.md           ← copy PT-BR aprovado (Fase 1)
 ├── index.html            ← a página (self-contained)
