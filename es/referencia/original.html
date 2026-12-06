@@ -92,9 +92,9 @@ hermes config set model qwen3-coder:30b-a3b --base-url http://localhost:11434/v1
     document.getElementById('rtctx').textContent = t.ctx;
     document.getElementById('rdesc').textContent = t.desc;
     document.getElementById('rchips').innerHTML = t.chips.map(function(c){
-      return '<span class="rchip'+(c[3]?' star':'')+'"><img src="https://linnoff88-dev.github.io/arckhe-local-kit/es/referencia/'+c[0]+'" alt=""><span><b>'+c[1]+'</b><br><code>'+(c[2].indexOf(':')>-1?'ollama pull '+c[2]:c[2]+' family')+'</code></span></span>';
+      return '<span class="rchip'+(c[3]?' star':'')+'"><img src="../../capa/lab-hero.jpg" alt=""><span><b>'+c[1]+'</b><br><code>'+(c[2].indexOf(':')>-1?'ollama pull '+c[2]:c[2]+' family')+'</code></span></span>';
     }).join('');
-    var lg = function(arr){ return arr.map(function(l){ return '<img src="https://linnoff88-dev.github.io/arckhe-local-kit/es/referencia/' + l + '" alt="">'; }).join(''); };
+    var lg = function(arr){ return arr.map(function(l){ return '<img src="../../capa/lab-hero.jpg" alt="">'; }).join(''); };
     document.getElementById('tmdate').textContent = t.tm[0];
     document.getElementById('tmnote').textContent = t.tm[1];
     document.getElementById('tmlg').innerHTML = lg(t.tm[2]);
